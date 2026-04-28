@@ -1,0 +1,209 @@
+@import url('https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;700&display=swap');
+*{
+    box-sizing: border-box;
+}
+body {
+    font-family: 'Comfortaa', cursive;
+    background-color: #f0f7ff; /* Světle modré pozadí pro odlišení od lekce "Být" */
+    color: #333;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+h1 {
+    color: #2d3436;
+    padding: 15px 40px;
+    border-radius: 50px;
+    border-bottom: 4px solid #74b9ff;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+h2 {
+    color: #2d3436;
+    margin-top: 40px;
+}
+
+.container {
+    width: 100%;
+    max-width: 1100px;
+    background: white;
+    padding: 20px;
+    border-radius: 30px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.05);
+    margin-bottom: 20px;
+}
+
+.section-title {
+    margin-top: 3rem;
+    text-align: center;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+th {
+    background-color: #00b894; /* Zelená pro Present Simple */
+    color: white;
+    padding: 15px;
+    font-size: 1.1em;
+}
+
+th:first-child { border-radius: 20px 0 0 0; }
+th:last-child { border-radius: 0 20px 0 0; }
+
+td {
+    padding: 12px;
+    text-align: center;
+    border-bottom: 2px solid #f1f2f6;
+    font-size: 1.05em;
+}
+
+.pronoun-en {
+    font-size: 1.2em;
+    font-weight: bold;
+    color: #d63031;
+}
+
+.verb-en {
+    color: #0984e3;
+    font-weight: bold;
+    background: #e1f5fe;
+    padding: 3px 8px;
+    border-radius: 8px;
+}
+
+.suffix {
+    color: #e84393; /* Růžová pro koncovky -s, -es */
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+.negative-en {
+    color: #d63031;
+    font-weight: bold;
+}
+
+.info-box {
+    background-color: #e8f8f5;
+    border-left: 5px solid #00b894;
+    padding: 15px;
+    margin-top: 20px;
+    border-radius: 10px;
+    max-width: 1100px;
+    line-height: 1.6;
+    width: 100%;
+}
+
+.rule-card {
+    display: inline-block;
+    background: #fff;
+    border: 2px dashed #00b894;
+    padding: 10px 20px;
+    margin: 10px;
+    border-radius: 15px;
+}
+
+.adverbs-translation{
+    font-style: italic;
+    font-size: .9em;
+
+    @media (max-width: 700px){
+        display: block;
+        margin-block: 5px 10px;;
+    }
+}
+
+.exercise-box {
+    background-color: #fff;
+    border: 2px solid #fab1a0;
+    padding: 20px;
+    border-radius: 20px;
+    width: 100%;
+    max-width: 1100px;
+}
+
+.page-break {
+    page-break-after: always;
+}
+
+
+@media print {
+    body { background-color: white; }
+    .container { box-shadow: none; border: 1px solid #ddd; }
+}
+
+@media print {
+    
+    body {
+        background-color: white;
+        padding: 0;
+        font-size: 10pt; /* Zmenšení základního písma pro tisk */
+    }
+
+    h1 {
+        box-shadow: none;
+        margin-bottom: 15px;
+        font-size: 18px !important;
+        padding: 5px 20px;
+        border-width: 1px;
+    }
+
+    h2 {
+        font-size: 16px !important;
+        margin-top: 1.5rem;
+    }
+
+    .container {
+        padding: 10px;
+        border-radius: 15px;
+        border: 1px solid #eee;
+        box-shadow: none;
+        margin-bottom: 10px;
+    }
+
+    th {
+        padding: 8px;
+        font-size: 15px !important;
+        
+    }
+
+    td {
+        padding: 6px !important;
+        font-size: 15px !important;
+        
+    }
+
+    .pronoun-en, .verb-en, .negative-en{
+        font-size: 15px !important;
+        
+    }
+
+    .verb-en, .pronoun-en, .pronoun-cz {
+        padding: 2px 5px !important;
+    }
+
+    .info-box {
+        font-size: 14px;
+        margin-top: 10px;
+        padding: 10px;
+    }
+
+    .exercise-box {
+        padding: 15px;
+        font-size: 0.9em;
+    }
+
+    .section-title {
+        margin-top: 1.5rem;
+    }
+
+    tr {
+        page-break-inside: avoid;
+    }
+}
