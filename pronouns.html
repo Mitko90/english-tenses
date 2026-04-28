@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zájmena a sloveso "Být"</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;700&display=swap');
+
+        body {
+            font-family: 'Comfortaa', cursive;
+            background-color: #fff9e6; /* Teplá žlutá */
+            color: #333;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        h1 {
+            color: #2d3436;
+            background: #ffeaa7;
+            padding: 10px 30px;
+            border-radius: 50px;
+            box-shadow: 4px 4px 0px #fab1a0;
+            margin-bottom: 30px;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1100px;
+            background: white;
+            padding: 15px;
+            border-radius: 30px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+        }
+
+        .section-title{
+            margin-top: 5rem;
+            text-align: center;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th {
+            background-color: #a29bfe; /* Fialová záhlaví */
+            color: white;
+            padding: 15px;
+            font-size: 1.1em;
+        }
+
+        th:first-child { border-radius: 20px 0 0 0; }
+        th:last-child { border-radius: 0 20px 0 0; }
+
+        td {
+            padding: 12px;
+            text-align: center;
+            border-bottom: 2px solid #f1f2f6;
+            font-size: 1.1em;
+        }
+
+        .pronoun-en {
+            font-size: 1.3em;
+            font-weight: bold;
+            color: #d63031; /* Červená */
+        }
+
+        .pronoun-cz {
+            color: #6c5ce7;
+            font-weight: bold;
+        }
+
+        .verb-en {
+            color: #0984e3; /* Modrá */
+            font-weight: bold;
+            background: #e1f5fe;
+            padding: 5px 10px;
+            border-radius: 10px;
+        }
+
+        .negative-en {
+            color: #d63031;
+            font-weight: bold;
+        }
+
+        tr:hover td {
+            background-color: #f1f2f6;
+            transform: scale(1.01);
+            transition: 0.2s;
+        }
+
+        .info-box {
+            background-color: #fff3cd;
+            border-left: 5px solid #ffc107;
+            padding: 15px;
+            margin-top: 20px;
+            border-radius: 10px;
+            max-width: 1100px;
+            line-height: 1.6;
+        }
+
+        .table{
+            margin-top: 1rem;
+        }
+
+        /* Styly pro novou sekci "This, That, These, Those" */
+.page-break {
+    page-break-after: always;
+}
+
+.near-text {
+    font-weight: bold; 
+    color: #6c5ce7; /* Fialová pro BLÍZKO */
+}
+
+.far-text {
+    font-weight: bold; 
+    color: #d63031; /* Červená pro DALEKO */
+}
+
+.table-subtitle {
+    display: block;
+    font-size: 0.8em;
+    color: #636e72;
+    font-weight: normal;
+}
+
+.example-header {
+    text-align: center; 
+    margin-top: 30px; 
+    color: #2d3436;
+}
+
+.pronoun-large {
+    font-size: 1.3em;
+    font-weight: bold;
+    color: #d63031;
+}
+
+.pronoun-description {
+    font-style: italic;
+    font-size: 0.9em;
+}
+
+        @media print {
+            body{
+                background-color: white;
+            }
+            h1 {
+                box-shadow: none;
+                margin-bottom: 20px;
+                font-size: 1.5em;
+                text-align: center;
+            }
+            .container{
+                padding: 0;
+                border-radius: 15px;
+            }
+            th {
+                font-size: 0.9em;
+            }
+            td {
+                padding: 8px !important; 
+                font-size: 0.85em !important;
+            }
+            .verb-en, .pronoun-en, .pronoun-cz {
+                padding: 0 !important;
+            }
+            .info-box {
+                font-size: 0.8em;
+                margin-top: 15px;
+            }
+            tr {
+                page-break-inside: avoid;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <h1>🇬🇧 Anglická zájmena a sloveso "To Be" 🇨🇿</h1>
+
+    <div class="container">
+        <table>
+            <thead>
+                <tr>
+                    <th>Zájmeno</th>
+                    <th>Překlad</th>
+                    <th>Sloveso</th>
+                    <th>Překlad</th>
+                    <th>Zápor</th>
+                    <th>Zkrácený</th>
+                    <th>Překlad</th>
+                    <th>Otázka</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td class="pronoun-en">I</td>
+                    <td class="pronoun-cz">já</td>
+                    <td><span class="verb-en">am</span></td>
+                    <td>jsem</td>
+                    <td class="negative-en">I am not</td>
+                    <td class="negative-en">I'm not</td>
+                    <td>nejsem</td>
+                    <td>Am I?</td>
+                </tr>
+                <tr>
+                    <td class="pronoun-en">You</td>
+                    <td class="pronoun-cz">ty</td>
+                    <td><span class="verb-en">are</span></td>
+                    <td>jsi</td>
+                    <td class="negative-en">you are not</td>
+                    <td class="negative-en">you aren't</td>
+                    <td>nejsi</td>
+                    <td>Are you?</td>
+                </tr>
+                <tr>
+                    <td class="pronoun-en">He</td>
+                    <td class="pronoun-cz">on</td>
+                    <td><span class="verb-en">is</span></td>
+                    <td>je</td>
+                    <td class="negative-en">he is not</td>
+                    <td class="negative-en">he isn't</td>
+                    <td>není</td>
+                    <td>Is he?</td>
+                </tr>
+                <tr>
+                    <td class="pronoun-en">She</td>
+                    <td class="pronoun-cz">ona</td>
+                    <td><span class="verb-en">is</span></td>
+                    <td>je</td>
+                    <td class="negative-en">she is not</td>
+                    <td class="negative-en">she isn't</td>
+                    <td>není</td>
+                    <td>Is she?</td>
+                </tr>
+                <tr>
+                    <td class="pronoun-en">It</td>
+                    <td class="pronoun-cz">ono</td>
+                    <td><span class="verb-en">is</span></td>
+                    <td>je</td>
+                    <td class="negative-en">it is not</td>
+                    <td class="negative-en">it isn't</td>
+                    <td>není</td>
+                    <td>Is it?</td>
+                </tr>
+                <tr>
+                    <td class="pronoun-en">We</td>
+                    <td class="pronoun-cz">my</td>
+                    <td><span class="verb-en">are</span></td>
+                    <td>jsme</td>
+                    <td class="negative-en">we are not</td>
+                    <td class="negative-en">we aren't</td>
+                    <td>nejsme</td>
+                    <td>Are we?</td>
+                </tr>
+                <tr>
+                    <td class="pronoun-en">You</td>
+                    <td class="pronoun-cz">vy</td>
+                    <td><span class="verb-en">are</span></td>
+                    <td>jste</td>
+                    <td class="negative-en">you are not</td>
+                    <td class="negative-en">you aren't</td>
+                    <td>nejste</td>
+                    <td>Are you?</td>
+                </tr>
+                <tr>
+                    <td class="pronoun-en">They</td>
+                    <td class="pronoun-cz">oni / ony</td>
+                    <td><span class="verb-en">are</span></td>
+                    <td>jsou</td>
+                    <td class="negative-en">they are not</td>
+                    <td class="negative-en">they aren't</td>
+                    <td>nejsou</td>
+                    <td>Are they?</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <div class="info-box">
+        <strong>Gramatická poznámka:</strong> <br>
+        1. <strong>Zápory:</strong> V angličtině se zápor tvoří přidáním <strong>"not"</strong>. V tabulce vidíme zkrácené tvary (aren't, isn't), které se používají nejčastěji v mluvené řeči.<br>
+        2. <strong>Otázky:</strong> Otázku tvoříme "přehozením" (inverzí) podmětu a slovesa (např. <em>You are</em> → <em>Are you?</em>).<br>
+        3. <strong>Pozor:</strong> Na rozdíl od češtiny musíme v angličtině zájmeno (I, you, he...) vždy vyslovit!
+    </div>
+
+    <div class="vowels-section">
+        <h2 class="section-title">Jména místo zájmen (Names instead of Pronouns)</h2>
+        <div class="info-box">
+            <strong>Důležité pravidlo:</strong> <br>
+            V angličtině (stejně jako v češtině) můžeme místo zájmena (he, she, it) použít konkrétní <strong>jméno</strong> nebo <strong>podstatné jméno</strong>. 
+            Sloveso "to be" pak zůstává ve stejném tvaru, jako by tam bylo <em>zájmeno</em>.
+        </div>
+
+        <div class="container table">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Podmět (Jméno)</th>
+                        <th>Český ekvivalent</th>
+                        <th>Sloveso (Klad)</th>
+                        <th>Zápor (Zkrácený)</th>
+                        <th>Český zápor</th>
+                        <th>Otázka</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="pronoun-en">Martin</td>
+                        <td class="pronoun-cz">On (He)</td>
+                        <td><span class="verb-en">is</span></td>
+                        <td class="negative-en">Martin isn't</td>
+                        <td>Martin není</td>
+                        <td>Is Martin?</td>
+                    </tr>
+                    <tr>
+                        <td class="pronoun-en">Jana</td>
+                        <td class="pronoun-cz">Ona (She)</td>
+                        <td><span class="verb-en">is</span></td>
+                        <td class="negative-en">Jana isn't</td>
+                        <td>Jana není</td>
+                        <td>Is Jana?</td>
+                    </tr>
+                    <tr>
+                        <td class="pronoun-en">The dog</td>
+                        <td class="pronoun-cz">To/Ono (It)</td>
+                        <td><span class="verb-en">is</span></td>
+                        <td class="negative-en">The dog isn't</td>
+                        <td>Pes není</td>
+                        <td>Is the dog?</td>
+                    </tr>
+                    <tr>
+                        <td class="pronoun-en">Martin and Jana</td>
+                        <td class="pronoun-cz">Oni (They)</td>
+                        <td><span class="verb-en">are</span></td>
+                        <td class="negative-en">Martin and Jana aren't</td>
+                        <td>Nejsou</td>
+                        <td>Are Martin and Jana?</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <div class="page-break"></div>
+
+
+    <h2 class="section-title">Ukazovací zájmena (This, That, These, Those)</h2>
+    
+    <div class="info-box">
+        <strong>Pravidlo blízkosti:</strong> <br>
+        V angličtině vybíráme slovo podle toho, jestli je věc <strong>blízko</strong> (v dosahu ruky) nebo <strong>daleko</strong>. 
+        Také musíme hlídat, jestli mluvíme o <strong>jedné věci</strong> (jednotné číslo) nebo o <strong>více věcech</strong> (množné číslo).
+    </div>
+<div class="container table">
+    <table>
+        <thead>
+            <tr>
+                <th>Vzdálenost</th>
+                <th>Jednotné číslo (1 věc)</th>
+                <th>Množné číslo (2+ věci)</th>
+                <th>Pomůcka</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td class="far-text">BLÍZKO <br> (tady)</td>
+                <td>
+                    <span class="pronoun-large">THIS</span>
+                    <span class="table-subtitle">(Tento / Tato / Toto)</span>
+                </td>
+                <td>
+                    <span class="pronoun-large">THESE</span>
+                    <span class="table-subtitle">(Tyto / Tito)</span>
+                </td>
+                <td>👇 <br> "Mám to v ruce"</td>
+            </tr>
+            <tr>
+                <td class="far-text">DALEKO <br> (tam)</td>
+                <td>
+                    <span class="pronoun-large">THAT</span>
+                    <span class="table-subtitle">(Tamten / Tamta / Tamto)</span>
+                </td>
+                <td>
+                    <span class="pronoun-large">THOSE</span>
+                    <span class="table-subtitle">(Tamty / Tamti)</span>
+                </td>
+                <td>👉 <br> "Ukazuji na to"</td>
+            </tr>
+        </tbody>
+    </table>
+    </div>
+
+    <h3 class="example-header">Příklady ve větách:</h3>
+    
+    <div class="container">
+        <table>
+            <thead>
+                <tr>
+                    <th>Anglická věta</th>
+                    <th>Český překlad</th>
+                    <th>Proč toto slovo?</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>This</strong> is my cat.</td>
+                    <td>Tohle je moje kočka.</td>
+                    <td class="pronoun-description">1 kočka, je u mě.</td>
+                </tr>
+                <tr>
+                    <td><strong>That</strong> is a plane.</td>
+                    <td>Tamto je letadlo.</td>
+                    <td class="pronoun-description">1 letadlo, je vysoko na nebi.</td>
+                </tr>
+                <tr>
+                    <td><strong>These</strong> are my shoes.</td>
+                    <td>Tohle jsou moje boty.</td>
+                    <td class="pronoun-description">2 boty, mám je na nohou.</td>
+                </tr>
+                <tr>
+                    <td><strong>Those</strong> are stars.</td>
+                    <td>Tamto jsou hvězdy.</td>
+                    <td class="pronoun-description">Mnoho hvězd, jsou daleko.</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+
+<div class="info-box">
+    <strong>Tip pro výslovnost (Pronunciation):</strong> <br>
+    Slova <strong>THIS</strong> a <strong>THESE</strong> znějí velmi podobně, ale můžeme je rozlišit takto: <br>
+    - <strong>This</strong> [ðɪs] – krátké "i", končí na ostré "s". <br>
+    - <strong>These</strong> [ðiːz] – dlouhé "í", na konci bzučí jako včela "z".
+</div>
+
+</body>
+</html>
